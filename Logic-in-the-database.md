@@ -72,7 +72,7 @@ This is the table to handle the persmissions per guild.
 Columns:
 * id
 * guildId
-* userId
+* rankId
 * permissionId
 
 permissionId:
