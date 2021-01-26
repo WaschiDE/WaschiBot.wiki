@@ -74,8 +74,8 @@ Columns:
 * permissionId
 
 permissionId:
-0 - null
-1 - Admin
-2 - Mod
-3 - AddQuotes
+* 0 - null
+* 1 - Admin
+* 2 - Mod
+* 3 - AddQuotes
 
