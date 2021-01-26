@@ -52,5 +52,30 @@ Columns:
 * datetime_start
 * datetime_end
 
+### t_quote
+This is the table to save quotes with the guild they are send in.
 
+Columns:
+* id
+* guildId
+* commiterId
+* quotedId
+* quoteContent
+* datetime
+
+
+### t_permission
+This is the table to handle the persmissions per guild.
+
+Columns:
+* id
+* guildId
+* userId
+* permissionId
+
+permissionId:
+0 - null
+1 - Admin
+2 - Mod
+3 - AddQuotes
 
