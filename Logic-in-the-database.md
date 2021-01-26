@@ -8,6 +8,8 @@ There are 4 tables in the database at the moment. To log all chats which are sen
 * t_guild
 * t_channel
 * t_user
+* t_quote
+* t_permission
 
 ### t_guild_message
 This is the main table for loged messages.
