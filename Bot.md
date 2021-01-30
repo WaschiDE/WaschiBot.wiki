@@ -14,4 +14,13 @@ jda.addEventListener(new Event());
 This is used to add an EventListener to the `jda` we created on top of the main method. You can add multiple EventListeners, from multiple Eventtypes. They are listed in [the documentation of the api](https://ci.dv8tion.net/job/JDA/javadoc/net/dv8tion/jda/api/hooks/ListenerAdapter.html). We will use some in the progression of this program.
 
 ## Additions
+```
+...
+import me.name.bot.listeners.MessageLogger;
+import net.dv8tion.jda.api.JDA;
+import net.dv8tion.jda.api.JDABuilder;
+import net.dv8tion.jda.api.OnlineStatus;
+import net.dv8tion.jda.api.entities.Activity;
+import net.dv8tion.jda.api.requests.GatewayIntent;
+```
 Make sure to import all classes at top! In case you use an IDE it won't be a problem as it takes care of this.
