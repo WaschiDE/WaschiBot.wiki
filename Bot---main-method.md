@@ -1,4 +1,5 @@
 # Bot - main method
+[Sourcecode](https://github.com/WaschbaerDE/WaschiBot/blob/master/src/main/java/me/name/bot/Bot.java)
 ## Initialization
 ```
 jda = JDABuilder.createLight(BOTTOKEN, GatewayIntent.GUILD_MESSAGES)                
