@@ -2,7 +2,7 @@ Welcome to the WaschiBot wiki!
 ## Project-Structure:
 
 bot
-* [Bot](https://github.com/WaschbaerDE/WaschiBot/wiki/Bot---main-method)
+* [Bot](https://github.com/WaschbaerDE/WaschiBot/wiki/Bot)
 * administration
   * SetQuoterRank
 * database
