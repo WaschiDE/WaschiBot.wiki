@@ -5,6 +5,8 @@
 jda = JDABuilder.createLight(BOTTOKEN, GatewayIntent.GUILD_MESSAGES)                
                 .build();
 ```
+**There were other initialization-methodes used in dv8tion, which DON'T work anymore!** 
+
 Is the main method to initialize a discord-bot in java. As you can see in this project you can add basic informations by calling methodes in front of the `.build()` e.g. you can use `.setStatus()` or `.setActivity()`. For the entry `BOTTOKEN` you have to add the token of your bot. You will find this at  [the discord developer portal](https://discord.com/developers/applications). I also use a seperate class to seperate the location of the token from the methode for safetyreasons, so you can push your project with out deleting the token everytime.
 
 ## AddEventListener
