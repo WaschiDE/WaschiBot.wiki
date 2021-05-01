@@ -28,3 +28,5 @@ bot
   * GetRoleIdsFromEvent
 
 lowercase = package | "highercase" = class
+
+[Flowchart](https://gitmind.com/app/flowchart/a302241167)
